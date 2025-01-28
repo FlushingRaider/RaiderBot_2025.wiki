@@ -1,6 +1,6 @@
 # RaiderBot 2025 Official Wiki.
 
-## Consider checking out our CAN-ID doc to view the CAN-ID's, as well as the PDH layout (coming soon)
+Consider checking out our CAN-ID doc to view the CAN-ID's, as well as the PDH layout (coming soon)
 
 [CAN-ID Doc](https://docs.google.com/spreadsheets/d/1h3whVBl01rsWzZR6ISesw2DAQHW6sapIZUBlHDRFP5o/edit?usp=sharing)
 
